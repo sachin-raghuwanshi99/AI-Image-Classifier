@@ -46,6 +46,7 @@ def main():
 
     if uploaded_file is not None:
         image = Image.open(uploaded_file).convert("RGB")
+        st.image(image, caption="Uploaded Image", use_container_width=True)
         btn = st.button("Classify Image")
 
         if btn:
