@@ -1,0 +1,22 @@
+[project]
+name = "image-classifier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sachin Raghuwanshi", email = "raghuwanshisachin887@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy<2.6",
+    "opencv-python>=5.1.0.95",
+    "streamlit>=1.69.0",
+    "tensorflow>=2.22.1",
+]
+
+[project.scripts]
+image-classifier = "image_classifier:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
