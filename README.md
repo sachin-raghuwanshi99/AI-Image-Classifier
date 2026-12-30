@@ -2,13 +2,15 @@
 
 An AI-powered image classification web application built using **Python, TensorFlow, and Streamlit**. Upload an image and let a pre-trained MobileNetV2 deep learning model identify its contents.
 
+🚀 **Live Demo:** [AI Image Classifier](https://ai-image-classifier-pro.streamlit.app/)
+
 ## 🚀 Features
 
 - Upload images in JPG and PNG formats.
 - Classify images using the pre-trained MobileNetV2 model.
 - Display the top 3 predicted categories.
 - Show prediction confidence scores in percentage.
-- Real-time image analysis through a simple interface.
+- Interactive image classification through a simple web interface.
 - Cached model loading for improved performance.
 
 ## 🛠️ Technologies Used
@@ -19,14 +21,14 @@ An AI-powered image classification web application built using **Python, TensorF
 - **OpenCV** – Image resizing and processing.
 - **NumPy** – Numerical operations and array manipulation.
 - **Streamlit** – Interactive web application.
-- **Pillow** – Image loading and processing.
+- **Pillow** – Image loading and handling.
 
 ## 📂 Project Structure
 
 ```text
-Image-Classifier/
+AI-Image-Classifier/
 │
-├── app.py
+├── main.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -37,13 +39,13 @@ Image-Classifier/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/sachin-raghuwanshi99/AI-Image-Classifier
+git clone https://github.com/sachin-raghuwanshi99/AI-Image-Classifier.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd Image-Classifier
+cd AI-Image-Classifier
 ```
 
 ### 3. Create a virtual environment
@@ -69,7 +71,7 @@ pip install -r requirements.txt
 ### 6. Run the application
 
 ```bash
-uv run streamlit run main.py
+streamlit run main.py
 ```
 
 The application will open in your browser.
@@ -90,13 +92,21 @@ This project uses **MobileNetV2**, a lightweight convolutional neural network pr
 
 It supports classification across 1,000 ImageNet categories.
 
+## 🌐 Live Application
+
+Try the deployed application:
+
+**[AI Image Classifier – Live Demo](https://ai-image-classifier-pro.streamlit.app/)**
+
+Upload an image and explore how deep learning can identify objects and categories.
+
 ## 🔮 Future Improvements
 
 - Support additional image formats.
-- Display prediction results with visual charts.
-- Improve the user interface and experience.
+- Display prediction results using visual charts.
+- Improve the user interface and user experience.
 - Add image history and download functionality.
-- Deploy the application online.
+- Explore additional pre-trained deep learning models.
 
 ## 👨‍💻 Author
 
